@@ -1,0 +1,361 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parth Chauhan | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #121212; /* Dark background default */
+      --text: #ffffff; /* Universal white text color */
+      --card-bg: #1e1e1e; /* Contrast dark card background */
+      --hero-gradient: linear-gradient(to right, #0d6efd, #003366);
+      --footer-bg: #0a58ca;
+      --link: #ffd54f;
+      --accent-color: #f39c12;
+    }
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text) !important;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      position: relative;
+    }
+    .hero {
+      background: var(--hero-gradient);
+      color: #ffffff !important;
+      padding: 80px 20px;
+      border-radius: 0 0 40px 40px;
+      text-align: center;
+    }
+    .hero h1 {
+      color: #ffffff !important;
+    }
+    .hero .lead {
+      color: #e0e0e0 !important;
+    }
+    .hero img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    .card {
+      border: none;
+      border-radius: 20px;
+      background: var(--card-bg);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      color: #ffffff !important;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+    .card h5, .card h3 {
+      color: #4da3ff !important; /* Vivid accessible light blue headings */
+    }
+    .section-title {
+      font-weight: 700;
+      color: #4da3ff !important;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+    .text-custom-muted {
+      color: #a0a8b0 !important;
+    }
+    .badge-tech {
+      background-color: rgba(13, 110, 253, 0.2);
+      color: #4da3ff !important;
+      border: 1px solid rgba(13, 110, 253, 0.4);
+      font-weight: 500;
+      margin: 4px;
+    }
+    footer {
+      background: var(--footer-bg);
+      color: #ffffff !important;
+      padding: 20px 0;
+      margin-top: 40px;
+      text-align: center;
+      border-radius: 20px 20px 0 0;
+    }
+    footer a {
+      color: var(--link) !important;
+      text-decoration: none;
+    }
+    .home-btn {
+      position: fixed;
+      top: 100px;
+      right: 20px;
+      z-index: 1100;
+      background: var(--footer-bg);
+      color: #ffffff !important;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .home-btn:hover {
+      background: var(--link);
+      color: #000000 !important;
+    }
+    .modal-content {
+      border-radius: 25px;
+      background: rgba(30, 30, 30, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+      animation: zoomIn 0.4s ease;
+      text-align: center;
+      padding: 30px;
+    }
+    @keyframes zoomIn {
+      from {transform: scale(0.8); opacity: 0;}
+      to {transform: scale(1); opacity: 1;}
+    }
+    .menu-list a {
+      display: block;
+      padding: 14px;
+      margin: 10px 0;
+      border-radius: 20px;
+      text-align: center;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+      color: #ffffff !important;
+      background: linear-gradient(90deg, #0d6efd, #0a58ca);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .menu-list a:hover {
+      background: linear-gradient(90deg, #ffc107, #ff9800);
+      color: #000000 !important;
+      transform: translateY(-2px);
+    }
+    .highlight-grade {
+      color: var(--accent-color) !important;
+      font-weight: bold;
+    }
+    /* Forces elements to respect white text requirements */
+    b, strong, span, ul, li, p, div {
+      color: inherit;
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menuModal" data-bs-smooth-scroll="true" tabindex="0">
+
+  <div class="alert alert-warning text-center mb-0 rounded-0 text-dark">
+    🚀 Welcome to my portfolio! Check out my technical developments and projects below.
+  </div>
+
+  <div class="home-btn" data-bs-toggle="modal" data-bs-target="#menuModal">
+    <i class="bi bi-list"></i> Menu
+  </div>
+
+  <section id="home" class="hero">
+    <img src="./profile.jpg" alt="Parth Chauhan" onerror="this.src='https://via.placeholder.com/150'">
+    <h1>Parth Chauhan</h1>
+    <p class="lead">Innovator & Builder | Diploma Computer Engineering Student</p>
+    
+    <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
+      <a href="mailto:pc24112008@gmail.com" class="btn btn-light btn-sm text-primary fw-bold">
+        <i class="bi bi-envelope-fill"></i> Email
+      </a>
+      <a href="https://www.linkedin.com/in/parth-chauhan-98a21232b" target="_blank" class="btn btn-outline-light btn-sm">
+        <i class="bi bi-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://github.com/pc6701/" target="_blank" class="btn btn-outline-warning btn-sm">
+        <i class="bi bi-github"></i> GitHub
+      </a>
+      <a href="tel:+918780356224" class="btn btn-success btn-sm text-white fw-bold">
+        <i class="bi bi-telephone-fill"></i> Contact Us
+      </a>
+    </div>
+  </section>
+
+  <div class="container py-5">
+    
+    <div id="about" class="card p-4 mb-4">
+      <h3 class="section-title">About Me</h3>
+      <p class="text-center fs-5">
+        Currently pursuing my <b>Diploma in Computer Engineering (Semester 5)</b> at <b>C.U. Shah Polytechnic</b>, Surendranagar, Gujarat. 
+        I am driven by core strengths in driving <b class="highlight-grade">new technical innovations</b> and continually <b class="highlight-grade">researching emerging programming paradigms</b>.
+      </p>
+    </div>
+
+    <div id="academics" class="card p-4 mb-4">
+      <h3 class="section-title">Academic Track Record</h3>
+      <div class="row text-center g-3">
+        <div class="col-6 col-md-3">
+          <div class="p-3 border border-secondary rounded">
+            <h5 class="highlight-grade mb-1">78.81%</h5>
+            <small class="text-custom-muted">10th Grade</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="p-3 border border-secondary rounded">
+            <h5 class="highlight-grade mb-1">8.71 SPI</h5>
+            <small class="text-custom-muted">Diploma Sem 1</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="p-3 border border-secondary rounded">
+            <h5 class="highlight-grade mb-1">8.30 SPI</h5>
+            <small class="text-custom-muted">Diploma Sem 2</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="p-3 border border-secondary rounded">
+            <h5 class="highlight-grade mb-1">8.50 SPI</h5>
+            <small class="text-custom-muted">Diploma Sem 3</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="skills" class="card p-4 mb-4">
+      <h3 class="section-title">Technical Skillset</h3>
+      <div class="d-flex flex-wrap justify-content-center">
+        <span class="badge badge-tech fs-6 p-2">C</span>
+        <span class="badge badge-tech fs-6 p-2">Python (with Core Modules)</span>
+        <span class="badge badge-tech fs-6 p-2">Machine Learning using Python</span>
+        <span class="badge badge-tech fs-6 p-2">Java</span>
+        <span class="badge badge-tech fs-6 p-2">PHP</span>
+        <span class="badge badge-tech fs-6 p-2">MongoDB</span>
+        <span class="badge badge-tech fs-6 p-2">HTML5 & Bootstrap</span>
+        <span class="badge badge-tech fs-6 p-2">CSS3</span>
+        <span class="badge badge-tech fs-6 p-2">Microsoft Excel / Suite</span>
+        <span class="badge badge-tech fs-6 p-2">Microsoft Copilot</span>
+      </div>
+    </div>
+
+    <div id="projects" class="mb-4">
+      <h3 class="section-title">Developed Projects</h3>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card p-3 h-100">
+            <h5><i class="bi bi-robot"></i> Machine Learning & Analytics</h5>
+            <ul class="mb-0">
+              <li><b>Apriori Algorithm Implementation:</b> Scaled data analysis rules using Python and Java frameworks.</li>
+              <li><b>AI Name Suggestion Engine:</b> Smart backend processing platform generated via Java.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-3 h-100">
+            <h5><i class="bi bi-globe"></i> Web Applications & Systems</h5>
+            <ul class="mb-0">
+              <li><b>Electro Store Website:</b> Production-ready digital storefront compiled with PHP and database storage.</li>
+              <li><b>Vehicle Rental Management:</b> System logic developed inside Java.</li>
+              <li><b>Web Desk & Dashboard UI:</b> Built layout using HTML5 and fluid Bootstrap frameworks.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-3 h-100">
+            <h5><i class="bi bi-cash-coin"></i> Converters & Utilities</h5>
+            <ul class="mb-0">
+              <li><b>Money 1-to-1 Exchange Converter:</b> Connected data parsing structures utilizing joint Python and Java algorithms.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-3 h-100">
+            <h5><i class="bi bi-controller"></i> Interactive & Mini Programs</h5>
+            <ul class="mb-0">
+              <li><b>Quiz Gaming Application:</b> Native program structures developed completely using C programming syntax.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="achievements" class="card p-4 mb-4">
+      <h3 class="section-title">Certifications & Achievements</h3>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="text-center p-2">
+            <i class="bi bi-shield-check text-success display-5"></i>
+            <h6 class="mt-2">IBM Cybersecurity</h6>
+            <small class="text-custom-muted">Course Certification Completion</small>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="text-center p-2">
+            <i class="bi bi-atom text-info display-5"></i>
+            <h6 class="mt-2">Quantum Physics Seminar</h6>
+            <small class="text-custom-muted">Attended Academic Summit at Ahmedabad</small>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="text-center p-2">
+            <i class="bi bi-trophy text-warning display-5"></i>
+            <h6 class="mt-2">Dreamvator Recognition</h6>
+            <small class="text-custom-muted">Innovation Excellence Credentials</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="skills-soft" class="card p-4 mb-4">
+      <h3 class="section-title">Collaborative Foundations</h3>
+      <div class="row text-center">
+        <div class="col-6 col-md-3 mb-2"><i class="bi bi-people-fill text-primary fs-3"></i><br><span>Teamwork</span></div>
+        <div class="col-6 col-md-3 mb-2"><i class="bi bi-chat-dots-fill text-primary fs-3"></i><br><span>Communication</span></div>
+        <div class="col-6 col-md-3"><i class="bi bi-search text-primary fs-3"></i><br><span>Attention to Detail</span></div>
+        <div class="col-6 col-md-3"><i class="bi bi-lightbulb text-primary fs-3"></i><br><span>Adaptability</span></div>
+      </div>
+    </div>
+
+    <div id="gaming" class="card p-4 mb-4">
+      <h3 class="section-title">Gaming Handles 🎮</h3>
+      <div class="row text-center g-2">
+        <div class="col-md-4"><span>Call of Duty:</span> <span class="badge bg-secondary">ParthCOD123</span></div>
+        <div class="col-md-4"><span>MadOut 2:</span> <span class="badge bg-secondary">MadOut_Parth</span></div>
+        <div class="col-md-4"><span>Minecraft:</span> <span class="badge bg-secondary">ParthMC6701</span></div>
+      </div>
+    </div>
+
+    <div id="vision" class="card p-4 mb-4 bg-primary text-white text-center">
+      <h3 class="mb-3 text-white">Our Vision</h3>
+      <p class="lead mb-0 text-white">"To create real-world impact by combining industry contributions, applied projects, and strong foundations in technology."</p>
+    </div>
+
+    <div id="contact" class="card p-4 mb-4 text-center">
+      <h3 class="section-title">Get In Touch</h3>
+      <p class="mb-2"><strong>Mobile Link: </strong><a href="tel:+918780356224" class="text-decoration-none fw-bold text-info">+91 8780356224</a></p>
+      <p class="mb-0"><strong>Primary Email: </strong><a href="mailto:pc24112008@gmail.com" class="text-decoration-none fw-bold text-info">pc24112008@gmail.com</a></p>
+    </div>
+
+  </div>
+  
+  <footer>
+    <p class="mb-0 text-white">&copy; 2026 Parth Chauhan | Open for Innovations</p>
+  </footer>
+
+  <div class="modal fade" id="menuModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <h5 class="mb-3 text-white"><i class="bi bi-compass-fill"></i> Jump To Section</h5>
+        <div class="menu-list">
+          <a href="#home" data-bs-dismiss="modal">Home</a>
+          <a href="#about" data-bs-dismiss="modal">About</a>
+          <a href="#academics" data-bs-dismiss="modal">Academic Records</a>
+          <a href="#skills" data-bs-dismiss="modal">Technical Skills</a>
+          <a href="#projects" data-bs-dismiss="modal">Projects</a>
+          <a href="#achievements" data-bs-dismiss="modal">Achievements</a>
+          <a href="#contact" data-bs-dismiss="modal">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
